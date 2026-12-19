@@ -1,0 +1,8 @@
+initial_wolves,wolf_gain_from_food,runs,final_tick,wolf_extinctions,wolf_extinctions_pct,sheep_extinctions,median_final_wolves,median_final_sheep,median_final_grass_patches,median_min_sheep_ticks_0_100
+25,15,20,500,1,5.0,0,32.5,224.5,776.5,94.5
+50,15,20,500,1,5.0,0,32.0,225.0,783.5,93.0
+100,15,20,500,0,0.0,0,34.0,212.5,818.5,78.5
+150,15,20,500,1,5.0,0,32.0,221.0,781.5,67.0
+200,15,20,500,7,35.0,0,21.5,235.0,771.5,52.0
+225,15,20,500,9,45.0,0,17.0,240.5,734.5,41.0
+250,15,20,500,14,70.0,0,0.0,250.0,722.5,39.5
